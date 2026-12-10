@@ -57,9 +57,6 @@ I have a strong interest in software development, including **Web Development**,
   <a href="mailto:asrafrf@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-%23333333.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/asrafa.trpl/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23833AB4.svg?&style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
   <a href="#" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
