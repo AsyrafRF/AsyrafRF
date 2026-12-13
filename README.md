@@ -82,6 +82,11 @@ I have a strong interest in software development, including **Web Development**,
 
 ---
 
+## 📈 Contribution Graph
+<p align="center">
+  <img src="https://github.pumbas.net/api/contributions/asyrafrf?colour=81A1C1&dotColour=D8DEE9" alt="Contribution Graph" />
+</p>
+
 ## 💻 Most Used Languages
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=AsyrafRF&layout=compact&theme=nord" alt="Top Languages" />
