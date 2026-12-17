@@ -60,7 +60,7 @@ I have a strong interest in software development, including **Web Development**,
   <a href="#" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
-  <a href="#" target="_blank">
+  <a href="https://x.com/asrafatrpl" target="_blank">
     <img src="https://img.shields.io/badge/X-%23000000.svg?&style=for-the-badge&logo=x&logoColor=white" />
   </a>
 </p>
